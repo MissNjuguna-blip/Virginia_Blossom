@@ -1,0 +1,30 @@
+body{
+    background-color: whitesmoke;
+}
+img{
+    height: 500px !important;
+    border-radius: 10px !important;
+}
+p{
+    padding: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 100px !important;
+    background-color: pink;
+    text-align: center;
+    font-weight: 200;
+    color: goldenrod;
+}
+
+section{ 
+    margin: 20px;
+}
+button{
+    background-color: pink;
+    color: goldenrod;
+    transition: 3s;
+    border-radius: 10px !important;
+}
+a{
+    color: pink;
+    
+}

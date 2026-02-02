@@ -1,0 +1,33 @@
+h2{
+    padding: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 100px !important;
+    background-color: pink;
+    text-align: center;
+    font-weight: 200;
+    color: goldenrod;
+}
+body{
+ background-image: url(../images/background7.jpg.jpg);
+}
+a{
+    color: pink!important;
+
+}
+a:hover{
+    transition: 3s;
+
+}
+img{
+    height: 500px !important;
+    border-radius: 10px !important;
+}
+section{
+    margin: 20px !important;
+}
+nav{
+    background-color: whitesmoke;
+}
+button{
+    background-color: whitesmoke;
+}

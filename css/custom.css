@@ -1,0 +1,26 @@
+body{
+    background-image: url(../images/background6.avif);
+}
+
+button{
+   color: whitesmoke;
+   background-color: pink;
+   border-radius: 10px !important;
+}
+a{
+    color: goldenrod;
+    background-color: pink;
+}
+img{
+    height: 500px !important;
+}
+a:hover{
+    transition: 3s;
+    color: whitesmoke;
+}
+h2{
+    color: goldenrod;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 40px !important
+
+}
